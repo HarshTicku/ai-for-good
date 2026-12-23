@@ -1,0 +1,6 @@
+Task mode: create from source/reference PPTX
+Primary deck-profile: product-platform
+Secondary gates: gtm-growth for Strava-style donor loop; engineering-platform for implementation plan
+Proof objects: current frontend deployed, real-data forecast/ranking backend, DynamoDB/Lambda/API Gateway plan, donor impact notification loop
+Brand constraints: cream background, marrow red accents, editorial serif headings, product-led narrative
+Known missing inputs: exact Blood Warriors website screenshots not supplied; source PPTX is image-based with no editable text, used as visual reference only
